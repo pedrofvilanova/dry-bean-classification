@@ -72,5 +72,5 @@ jupyter notebook dry_bean_analysis.ipynb
 
 A complete workflow of how the analysis works can be seen below:
 
-<img width="952" height="1285" alt="workflow" src="https://github.com/user-attachments/assets/e42b0b30-7ca3-4ec6-a830-fd6851beb167" />
+<img src="workflow.jpg" alt="Workflow of the analysis" width="500">
 
