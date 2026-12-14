@@ -22,7 +22,7 @@ The project in this repository asks:
 
 ``figure_*.png``: the figures the notebook saves.
 
-``workflow.png``: flowchart of the analysis created with Lucidchart (https://lucid.co/lucidchart).
+``workflow.jpg``: flowchart of the analysis created with Lucidchart (https://lucid.co/lucidchart).
 
 ``LICENSE``: MIT licence for the code.
 
@@ -52,4 +52,25 @@ pip install pandas numpy matplotlib seaborn scikit-learn openpyxl notebook
 ## :bar_chart: Data
 
 Data analyzed in this repository come from UCI Machine Learning Repository: Dry Bean dataset, doi:10.24432/C50S4B, licensed under CC BY 4.0. The dataset was downloaded from Kaggle and can be publicly accessed [here](https://www.kaggle.com/datasets/muratkokludataset/dry-bean-dataset). Data is in spreadsheet format named ``Dry_Bean_Dataset.xlsx``.
+
+## :running: Running the code 
+
+1. Option 1: Google Colab
+In Google Drive, create a folder called ``Dry_Bean_Project`` inside the My Drive folder. Put both ``dry_bean_analysis.ipynb``and ``Dry_Bean_Dataset.xlsx``in the same folder. Lastely, open the notebook using Colab and run the cells. A message will prompt to access Google Drive, the access must be allowed.
+
+2. Option 2: Jupyter (recommended)
+You can set a jupyter notebook by cloning this repository, installing the packages and running the code, as follows:
+
+```
+git clone https://github.com/pedrofvilanova/dry-bean-classification.git
+cd dry-bean-classification
+pip install pandas numpy matplotlib seaborn scikit-learn openpyxl notebook
+jupyter notebook dry_bean_analysis.ipynb
+```
+
+## Analysis steps
+
+A complete workflow of how the analysis works can be seen below:
+
+<img width="952" height="1285" alt="workflow" src="https://github.com/user-attachments/assets/e42b0b30-7ca3-4ec6-a830-fd6851beb167" />
 
