@@ -17,11 +17,16 @@ The project in this repository asks:
 ## :page_facing_up: Repository contents
 
 ``dry_bean_analysis.ipynb``: the annotated analysis notebook (steps 1 to 5)
+
 ``Dry_Bean_Dataset.xlsx``: the dataset (13,611 beans, 16 measurements plus the variety)
-``figure_*.png``: the figures the notebook saves (listed under Expected output)
-``workflow.png``: flowchart of the analysis created with Lucidchart (https://lucid.co/lucidchart)
-``LICENSE``: MIT licence for the code
-``README.md``: this file
+
+``figure_*.png``: the figures the notebook saves.
+
+``workflow.png``: flowchart of the analysis created with Lucidchart (https://lucid.co/lucidchart).
+
+``LICENSE``: MIT licence for the code.
+
+``README.md``: this file.
 
 
 
