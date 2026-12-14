@@ -70,7 +70,12 @@ jupyter notebook dry_bean_analysis.ipynb
 
 ## Analysis steps
 
-A complete workflow of how the analysis works can be seen below:
+A complete workflow of the analysis can be seen below:
 
 <img src="workflow.jpg" alt="Workflow of the analysis" width="500">
 
+## References
+
+1. Koklu, M. and Özkan, I. A. (2020). Multiclass classification of dry beans using computer vision and machine learning techniques. Computers and Electronics in Agriculture, 174, 105507. doi:10.1016/j.compag.2020.105507
+
+2. Dry Bean [Dataset] (2020). UCI Machine Learning Repository. doi:10.24432/C50S4B
