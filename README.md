@@ -59,7 +59,7 @@ Data analyzed in this repository come from UCI Machine Learning Repository: Dry 
    
 In Google Drive, create a folder called ``Dry_Bean_Project`` inside the My Drive folder. Put both ``dry_bean_analysis.ipynb``and ``Dry_Bean_Dataset.xlsx``in the same folder. Lastely, open the notebook using Colab and run the cells. A message will prompt to access Google Drive, the access must be allowed.
 
-3. Option 2: Jupyter (recommended)
+2. Option 2: Jupyter (recommended)
    
 You can set a jupyter notebook by cloning this repository, installing the packages and running the code, as follows:
 
