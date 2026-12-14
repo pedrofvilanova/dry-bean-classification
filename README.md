@@ -51,7 +51,7 @@ The current code was tested in Google Colab (December 2026) with:
 
 In order to install these packages on a personal computer:
 
-``
+```
 pip install pandas numpy matplotlib seaborn scikit-learn openpyxl notebook
-``
+```
 
