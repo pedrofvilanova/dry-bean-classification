@@ -2,7 +2,7 @@
 
 Dry bean is one of the most important crops in the world and it has a wide genetic variability. Therefore, the correct classification of varieties is of unparalleled importance for marketing and production. Koklu & Özkan (2020) developed a computer vision system to acquire features of seven different varieties in order to obtain a uniform seed classification. As part of the requirements for completion of the SWBio DTP (University of Bristol): Data Science and Machine Learning for the Biosciences (2026) taught module, data from Koklu & Özkan (2020) (doi:10.24432/C50S4B) were obtained and used in a machine learning classification pipeline using Python described in this repository. 
 
-## :dart: Motivation and Goals
+## Motivation and Goals
 
 Because seeds of dry bean are often mixed, and varieties differ in value, producers have a need to sort the seeds. Koklu and Özkan (2020) photographed 13,611 seeds of dry bean. Using the features extracted from these images of seven different dry bean varieties through a computer vision system, is it possible to correctly classify these varieties using machine learning models?
 
