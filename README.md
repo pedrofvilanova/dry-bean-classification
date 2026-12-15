@@ -92,10 +92,10 @@ Data analyzed in this repository come from UCI Machine Learning Repository: Dry 
 
 **1. Option 1: Google Colab**
    
-In Google Drive, create a folder called ``Dry_Bean_Project`` inside the My Drive folder. Put both ``dry_bean_analysis.ipynb``and ``Dry_Bean_Dataset.xlsx``in the same folder. Lastely, open the notebook using Colab and run the cells. A message will prompt to access Google Drive, the access must be allowed.
+Click [here](https://drive.google.com/file/d/1Pz-F1EqWNImqdUB_kyzrXCnqpJ6U8FFF/view?usp=sharing) to open the Google Colab notebook containing the pipeline. On the left panel, click on "Files" and upload the file ``Dry_Bean_Dataset.xlsx``. Then, run the cells.
 
 **2. Option 2: Jupyter (recommended)**
-   
+
 You can set a jupyter notebook by cloning this repository, installing the packages and running the code, as follows:
 
 ```
