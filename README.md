@@ -1,12 +1,12 @@
 # :leaves: Classification of seven dry bean varieties using image-derived data 
 
-Dry bean is one of the most important crops in the world and it has a wide genetic variability. Therefore, the correct classification of varieties is of unparalled importance for marketing and production. Koklu & Özkan (2020) developed a computer vision system to acquire features of seven different varieties in order to obtain an uniform seed classification. As part of the requirements for completion of the SWBio DTP (University of Bristol): Data Science and Machine Learning for the Biosciences (2026) taught module, data from Koklu & Özkan (2020) (doi:10.24432/C50S4B) were collected and used in a machine learning classification pipeline using Python described in this repository. 
+Dry bean is one of the most important crops in the world and it has a wide genetic variability. Therefore, the correct classification of varieties is of unparalleled importance for marketing and production. Koklu & Özkan (2020) developed a computer vision system to acquire features of seven different varieties in order to obtain a uniform seed classification. As part of the requirements for completion of the SWBio DTP (University of Bristol): Data Science and Machine Learning for the Biosciences (2026) taught module, data from Koklu & Özkan (2020) (doi:10.24432/C50S4B) were obtained and used in a machine learning classification pipeline using Python described in this repository. 
 
 ## :dart: Motivation and Goals
 
 Because seeds of dry bean are often mixed, and varieties differ in value, producers have a need to sort the seeds. Koklu and Özkan (2020) photographed 13,611 seeds of dry bean. Using the features extracted from these images of seven different dry bean varieties through a computer vision system, is it possible to correctly classify these varieties using machine learning models?
 
-The dataset contains 13,611 observations of seven varieties grown in Turkey: Barbunya, Bombay, Cali, Dermason, Horoz, Seker and Sira. The researchers extracted 16 features from each of the images describing size and shape. Therefore, in this project, there are 16 "X" variables and one "Y" variable, which is the depicted in "Class" column, i.e, the dry bean variety. 
+The dataset contains 13,611 observations of seven varieties grown in Turkey: Barbunya, Bombay, Cali, Dermason, Horoz, Seker and Sira. The researchers extracted 16 features from each of the images describing size and shape. Therefore, in this project, there are 16 "X" variables and one "Y" variable, which is depicted in "Class" column, i.e, the dry bean variety. 
 
 The project in this repository asks:
 
