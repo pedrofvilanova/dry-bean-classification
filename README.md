@@ -11,7 +11,7 @@ The dataset contains 13,611 observations of seven varieties grown in Turkey: Bar
 The project in this repository asks:
 
 1. How well can the 16 measurements classify a dry bean to its correct variety?
-2. Which of the measurements carry the most information and are decisive for classification?
+2. Which measurements does the random forest rely on most?
 3. Which varieties are confused with each other?
 4. How close does the accuracy of a decision tree, random forest and/or logistic regression come to the accuracy of a Support Vector Machine (SVM) modeled by the original authors?
 
