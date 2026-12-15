@@ -76,8 +76,64 @@ A complete workflow of the analysis can be seen below:
 
 <img src="workflow.jpg" alt="Workflow of the analysis" width="500">
 
+1. The first step of the analysis is loading the dataset and checking it. The code reads the data, checks if there are missing values, removes duplicated rows and fix a misspelling in a column name.
+2. After loading and checking comes exploration. The code count beans per variety, compares size and shape between varities using box plots, histograms and a pair plot.
+3. Analysis of the measurements. A correlation heatmap and a Principal Component Analysis (PCA) are generated to provide information on how much information the 16 measurements share.
+4. Modelling. The dataset is splited in 80/20 training and test sets, stratified by the variety type. Then, decision trees are fitted with increasing depths, a random forest containing 300 trees and, finally, a logistic regression using standardised measurements. Each model is checked using 5-fold cross-validation.
+5. The end of the code explores the confusion matrices and features importances to demonstrate what measurements matter the most. 
+
+## Expected output
+
+After running the pipeline, you should have:
+1. Cleaned data: 13,543 beans after removing duplicates in the dataaset.
+2. The pipeline described here uses 10,834 beans for training and 2,709 for testing.
+3. For the models, it is assumed a baseline accuracy of 26.2% (which means always guessing the Dermason variety).
+
+The model summary containing the test accuracy and a 5-fold cross-validation (including mean and standard deviation) should be close to the results below (obtained in a run during December 2026):
+
+```
+Decision tree, 3 levels: 77.0% test
+Decision tree, no depth limit: 89.7% test; cross-validation 89.5 ± 0.7%
+Random forest: 92.0% test; cross-validation 92.6 ± 0.2%
+Logistic regression: 91.9% test; cross-validation 92.4 ± 0.2%
+```
+
+By the end of the pipeline, the follow files below must have been generated:
+
+``figure_1_beans_per_variety.png``: number of beans per variety.
+
+``figure_2_size_and_shape.png``: size, elongation, roundness and compactness by variety
+
+``figure_3_distributions.png``: histograms of all 16 measurements (variables).
+
+``figure_4_pairplot.png``: pairwise scatter plots of four measurements, coloured by variety.
+
+``figure_5_correlations.png``: correlations between the 16 measurements.
+
+``figure_6_pca.png``: variance explained by each principal component, and beans plotted on the first two components.
+
+``figure_tree_depth.png``: training and test accuracy against tree depth.
+
+``figure_decision_tree.png``: the 3-level decision tree.
+
+``figure_model_comparison.png``: test accuracy of each model against the baseline and the published support vector machine (93.13%).
+
+``figure_confusion_matrix.png``: random forest predictions as a percentage of each true variety.
+
+``figure_feature_importance.png``: random forest importance of each measurement.
+
+## Licence
+
+The presented code is under the MIT licence, the dataset is not included in that licence, which remains as CC BY 4.0 according to the authors. In case of reusing the dataset, Koklu and Özkan (2020) should be cited.
+
 ## References
 
 1. Koklu, M. and Özkan, I. A. (2020). Multiclass classification of dry beans using computer vision and machine learning techniques. Computers and Electronics in Agriculture, 174, 105507. doi:10.1016/j.compag.2020.105507
 
 2. Dry Bean [Dataset] (2020). UCI Machine Learning Repository. doi:10.24432/C50S4B
+
+## Author 
+
+Pedro Fernando Vilanova Ferreira, SWBio DTP, University of Exeter.
+
+The code follows the Bristol training course materials (Data Analysis in Python).
