@@ -26,7 +26,7 @@ dry-bean-classification/
 ├── dry_bean_analysis.ipynb    
 ├── Dry_Bean_Dataset.xlsx              
 ├── workflow.png                       
-└── figures/                           
+└── output/                           
     ├── figure_1_beans_per_variety.png
     ├── figure_2_size_and_shape.png
     ├── figure_3_distributions.png
