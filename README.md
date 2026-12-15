@@ -16,6 +16,30 @@ The project in this repository asks:
 
 ## :page_facing_up: Repository contents
 
+The repository contents and the structure of directories is depicted below:
+
+```text
+dry-bean-classification/
+├── README.md                          
+├── LICENSE                            
+├── requirements.txt                   
+├── dry_bean_analysis.ipynb    
+├── Dry_Bean_Dataset.xlsx              
+├── workflow.png                       
+└── figures/                           
+    ├── figure_1_beans_per_variety.png
+    ├── figure_2_size_and_shape.png
+    ├── figure_3_distributions.png
+    ├── figure_4_pairplot.png
+    ├── figure_5_correlations.png
+    ├── figure_6_pca.png
+    ├── figure_tree_depth.png
+    ├── figure_decision_tree.png
+    ├── figure_model_comparison.png
+    ├── figure_confusion_matrix.png
+    └── figure_feature_importance.png
+```
+
 ``dry_bean_analysis.ipynb``: the annotated analysis notebook (steps 1 to 5)
 
 ``Dry_Bean_Dataset.xlsx``: the dataset (13,611 beans, 16 measurements plus the variety)
