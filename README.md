@@ -1,4 +1,4 @@
-# :leaves: Classification of seven dry bean varieties using image-derived data 
+# Classification of seven dry bean varieties using image-derived data 
 
 Dry bean is one of the most important crops in the world and it has a wide genetic variability. Therefore, the correct classification of varieties is of unparalleled importance for marketing and production. Koklu & Özkan (2020) developed a computer vision system to acquire features of seven different varieties in order to obtain a uniform seed classification. As part of the requirements for completion of the SWBio DTP (University of Bristol): Data Science and Machine Learning for the Biosciences (2026) taught module, data from Koklu & Özkan (2020) (doi:10.24432/C50S4B) were obtained and used in a machine learning classification pipeline using Python described in this repository. 
 
@@ -15,7 +15,7 @@ The project in this repository asks:
 3. Which varieties are confused with each other?
 4. How close does the accuracy of a decision tree, random forest and/or logistic regression come to the accuracy of a Support Vector Machine (SVM) modeled by the original authors?
 
-## :page_facing_up: Repository contents
+## Repository contents
 
 The repository contents and the structure of directories is depicted below:
 
@@ -24,8 +24,7 @@ dry-bean-classification/
 ├── README.md                          
 ├── LICENSE                            
 ├── requirements.txt                   
-├── dry_bean_analysis.ipynb    
-├── Dry_Bean_Dataset.xlsx              
+├── dry_bean_analysis.ipynb                 
 ├── workflow.jpg                
 └── output/                           
     ├── figure_1_beans_per_variety.png
@@ -39,6 +38,8 @@ dry-bean-classification/
     ├── figure_model_comparison.png
     ├── figure_confusion_matrix.png
     └── figure_feature_importance.png
+└── data/                           
+    └── Dry_Bean_Dataset.xlsx
 ```
 
 ``dry_bean_analysis.ipynb``: the annotated analysis notebook (steps 1 to 5)
@@ -55,7 +56,7 @@ dry-bean-classification/
 
 ``requirements.txt``: file containing required packages and their versions to be installed.
 
-## :warning: Requirements
+## Requirements
 
 1. Python 3.11 or newer
 2. pandas, numpy, matplotlib, seaborn, scikit-learn, and openpyxl (pandas needs openpyxl to read .xlsx files)
@@ -84,7 +85,7 @@ pip install -r requirements.txt
 ```
 
 
-## :bar_chart: Data
+## Data
 
 Data analyzed in this repository come from UCI Machine Learning Repository: Dry Bean dataset, doi:10.24432/C50S4B, licensed under CC BY 4.0. The dataset was downloaded from Kaggle and can be publicly accessed [here](https://www.kaggle.com/datasets/muratkokludataset/dry-bean-dataset). Data is in spreadsheet format named ``Dry_Bean_Dataset.xlsx``.
 
@@ -105,7 +106,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn openpyxl notebook
 jupyter notebook dry_bean_analysis.ipynb
 ```
 
-## :computer: Analysis steps
+## Analysis steps
 
 A complete workflow of the analysis can be seen below:
 
@@ -120,7 +121,7 @@ A complete workflow of the analysis can be seen below:
 4. Modelling. The dataset is splited in 80/20 training and test sets, stratified by the variety type. Then, decision trees are fitted with increasing depths, a random forest containing 300 trees and, finally, a logistic regression using standardised measurements. Each model is checked using 5-fold cross-validation.
 5. The end of the code explores the confusion matrix and features importance to demonstrate what measurements matter the most. 
 
-## :file_folder: Expected output
+## Expected output
 
 After running the pipeline, you should have:
 1. Cleaned data: 13,543 beans after removing duplicates in the dataaset.
@@ -160,17 +161,17 @@ By the end of the pipeline, the follow files below must have been generated:
 
 ``figure_feature_importance.png``: random forest importance of each measurement.
 
-## :balance_scale: Licence
+## Licence
 
 The presented code is under the MIT licence, the dataset is not included in that licence, which remains as CC BY 4.0 according to the authors. In case of reusing the dataset, Koklu and Özkan (2020) should be cited.
 
-## :book: References
+## References
 
 1. Koklu, M. and Özkan, I. A. (2020). Multiclass classification of dry beans using computer vision and machine learning techniques. Computers and Electronics in Agriculture, 174, 105507. doi:10.1016/j.compag.2020.105507
 
 2. Dry Bean [Dataset](https://archive.ics.uci.edu/dataset/602/dry+bean+dataset) (2020). UCI Machine Learning Repository. doi:10.24432/C50S4B
 
-## :fountain_pen: Author 
+## Author 
 
 Pedro Fernando Vilanova Ferreira, SWBio DTP, University of Exeter.
 
