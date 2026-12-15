@@ -51,6 +51,14 @@ In order to install these packages on a personal computer:
 pip install pandas numpy matplotlib seaborn scikit-learn openpyxl notebook
 ```
 
+or alternatively use the ``requirements.txt`` to install packages with correct versions:
+
+
+```
+pip install -r requirements.txt
+```
+
+
 ## :bar_chart: Data
 
 Data analyzed in this repository come from UCI Machine Learning Repository: Dry Bean dataset, doi:10.24432/C50S4B, licensed under CC BY 4.0. The dataset was downloaded from Kaggle and can be publicly accessed [here](https://www.kaggle.com/datasets/muratkokludataset/dry-bean-dataset). Data is in spreadsheet format named ``Dry_Bean_Dataset.xlsx``.
