@@ -88,7 +88,7 @@ pip install -r requirements.txt
 
 Data analyzed in this repository come from UCI Machine Learning Repository: Dry Bean dataset, doi:10.24432/C50S4B, licensed under CC BY 4.0. The dataset was downloaded from Kaggle and can be publicly accessed [here](https://www.kaggle.com/datasets/muratkokludataset/dry-bean-dataset). Data is in spreadsheet format named ``Dry_Bean_Dataset.xlsx``.
 
-## :running: Running the code 
+## Running the code 
 
 **1. Option 1: Google Colab**
    
