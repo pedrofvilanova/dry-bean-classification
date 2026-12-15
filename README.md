@@ -28,6 +28,8 @@ The project in this repository asks:
 
 ``README.md``: this file.
 
+``requirements.txt``: file containing required packages and their versions to be installed.
+
 ## :warning: Requirements
 
 1. Python 3
