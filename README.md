@@ -74,7 +74,10 @@ jupyter notebook dry_bean_analysis.ipynb
 
 A complete workflow of the analysis can be seen below:
 
+<p align="center">
 <img src="workflow.jpg" alt="Workflow of the analysis" width="500">
+</p>
+
 
 1. The first step of the analysis is loading the dataset and checking it. The code reads the data, checks if there are missing values, removes duplicated rows and fix a misspelling in a column name.
 2. After loading and checking comes exploration. The code count beans per variety, compares size and shape between varities using box plots, histograms and a pair plot.
