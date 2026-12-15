@@ -25,7 +25,8 @@ dry-bean-classification/
 ├── LICENSE                            
 ├── requirements.txt                   
 ├── dry_bean_analysis.ipynb                 
-├── workflow.jpg                
+├── workflow.jpg
+├── Dry_Bean_Dataset.xlsx          
 └── output/                           
     ├── figure_1_beans_per_variety.png
     ├── figure_2_size_and_shape.png
@@ -38,8 +39,6 @@ dry-bean-classification/
     ├── figure_model_comparison.png
     ├── figure_confusion_matrix.png
     └── figure_feature_importance.png
-└── data/                           
-    └── Dry_Bean_Dataset.xlsx
 ```
 
 ``dry_bean_analysis.ipynb``: the annotated analysis notebook (steps 1 to 5)
