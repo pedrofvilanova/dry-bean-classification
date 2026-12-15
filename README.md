@@ -35,12 +35,12 @@ The project in this repository asks:
 
 The current code was tested in Google Colab (December 2026) with:
 
-1. Python 3.13.18
+1. Python 3.13.18 (needs Python 3.11 or newer)
 2. pandas 2.2.3
 3. numpy 2.4.6
 4. matplotlib 3.10.0
 5. seaborn 0.13.2
-6. sklearn 1.6.1
+6. scikit-learn 1.6.1
 7. openpyxl 3.1.5
 
 In order to install these packages on a personal computer:
