@@ -118,7 +118,7 @@ A complete workflow of the analysis can be seen below:
 2. After loading and checking comes exploration. The code count beans per variety, compares size and shape between varities using box plots, histograms and a pair plot.
 3. Analysis of the measurements. A correlation heatmap and a Principal Component Analysis (PCA) are generated to provide information on how much information the 16 measurements share.
 4. Modelling. The dataset is splited in 80/20 training and test sets, stratified by the variety type. Then, decision trees are fitted with increasing depths, a random forest containing 300 trees and, finally, a logistic regression using standardised measurements. Each model is checked using 5-fold cross-validation.
-5. The end of the code explores the confusion matrices and features importances to demonstrate what measurements matter the most. 
+5. The end of the code explores the confusion matrix and features importance to demonstrate what measurements matter the most. 
 
 ## :file_folder: Expected output
 
