@@ -55,11 +55,11 @@ Data analyzed in this repository come from UCI Machine Learning Repository: Dry 
 
 ## :running: Running the code 
 
-1. Option 1: Google Colab
+**1. Option 1: Google Colab**
    
 In Google Drive, create a folder called ``Dry_Bean_Project`` inside the My Drive folder. Put both ``dry_bean_analysis.ipynb``and ``Dry_Bean_Dataset.xlsx``in the same folder. Lastely, open the notebook using Colab and run the cells. A message will prompt to access Google Drive, the access must be allowed.
 
-2. Option 2: Jupyter (recommended)
+**2. Option 2: Jupyter (recommended)**
    
 You can set a jupyter notebook by cloning this repository, installing the packages and running the code, as follows:
 
@@ -70,7 +70,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn openpyxl notebook
 jupyter notebook dry_bean_analysis.ipynb
 ```
 
-## Analysis steps
+## :computer: Analysis steps
 
 A complete workflow of the analysis can be seen below:
 
@@ -85,7 +85,7 @@ A complete workflow of the analysis can be seen below:
 4. Modelling. The dataset is splited in 80/20 training and test sets, stratified by the variety type. Then, decision trees are fitted with increasing depths, a random forest containing 300 trees and, finally, a logistic regression using standardised measurements. Each model is checked using 5-fold cross-validation.
 5. The end of the code explores the confusion matrices and features importances to demonstrate what measurements matter the most. 
 
-## Expected output
+## :file_folder: Expected output
 
 After running the pipeline, you should have:
 1. Cleaned data: 13,543 beans after removing duplicates in the dataaset.
@@ -125,17 +125,17 @@ By the end of the pipeline, the follow files below must have been generated:
 
 ``figure_feature_importance.png``: random forest importance of each measurement.
 
-## Licence
+## :balance_scale: Licence
 
 The presented code is under the MIT licence, the dataset is not included in that licence, which remains as CC BY 4.0 according to the authors. In case of reusing the dataset, Koklu and Özkan (2020) should be cited.
 
-## References
+## :book: References
 
 1. Koklu, M. and Özkan, I. A. (2020). Multiclass classification of dry beans using computer vision and machine learning techniques. Computers and Electronics in Agriculture, 174, 105507. doi:10.1016/j.compag.2020.105507
 
 2. Dry Bean [Dataset] (2020). UCI Machine Learning Repository. doi:10.24432/C50S4B
 
-## Author 
+## :fountain_pen: Author 
 
 Pedro Fernando Vilanova Ferreira, SWBio DTP, University of Exeter.
 
