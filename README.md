@@ -57,12 +57,12 @@ dry-bean-classification/
 
 ## :warning: Requirements
 
-1. Python 3
+1. Python 3.11 or newer
 2. pandas, numpy, matplotlib, seaborn, scikit-learn, and openpyxl (pandas needs openpyxl to read .xlsx files)
 
 The current code was tested in Google Colab (December 2026) with:
 
-1. Python 3.13.18 (needs Python 3.11 or newer)
+1. Python 3.13.18 
 2. pandas 2.2.3
 3. numpy 2.4.6
 4. matplotlib 3.10.0
@@ -168,7 +168,7 @@ The presented code is under the MIT licence, the dataset is not included in that
 
 1. Koklu, M. and Özkan, I. A. (2020). Multiclass classification of dry beans using computer vision and machine learning techniques. Computers and Electronics in Agriculture, 174, 105507. doi:10.1016/j.compag.2020.105507
 
-2. Dry Bean [Dataset] (2020). UCI Machine Learning Repository. doi:10.24432/C50S4B
+2. Dry Bean [Dataset](https://archive.ics.uci.edu/dataset/602/dry+bean+dataset) (2020). UCI Machine Learning Repository. doi:10.24432/C50S4B
 
 ## :fountain_pen: Author 
 
