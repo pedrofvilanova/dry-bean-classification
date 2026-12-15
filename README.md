@@ -12,7 +12,8 @@ The project in this repository asks:
 
 1. How well can the 16 measurements classify a dry bean to its correct variety?
 2. Which of the measurements carry the most information and are decisive for classification?
-3. Which varieties are confused with eacher and if so, why?
+3. Which varieties are confused with each other?
+4. How close does the accuracy of a decision tree, random forest and/or logistic regression come to the accuracy of a Support Vector Machine (SVM) modeled by the original authors?
 
 ## :page_facing_up: Repository contents
 
@@ -25,7 +26,7 @@ dry-bean-classification/
 ├── requirements.txt                   
 ├── dry_bean_analysis.ipynb    
 ├── Dry_Bean_Dataset.xlsx              
-├── workflow.png                       
+├── workflow.jpg                
 └── output/                           
     ├── figure_1_beans_per_variety.png
     ├── figure_2_size_and_shape.png
